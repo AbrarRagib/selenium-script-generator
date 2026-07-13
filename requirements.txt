@@ -1,0 +1,4 @@
+# Core generator runs with NO dependencies (offline mock mode).
+anthropic>=0.40.0     # only needed to call the real Anthropic API
+selenium>=4.0         # only needed to RUN the generated test, not to generate it
+pytest>=7.0

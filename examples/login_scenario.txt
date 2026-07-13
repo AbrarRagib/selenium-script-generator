@@ -1,0 +1,2 @@
+Go to the login page. Enter user@test.com into the email field and enter secret123
+into the password field. Click the Login button. Verify the dashboard is shown.
